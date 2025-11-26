@@ -1,0 +1,29 @@
+﻿
+#progressBackgroundFilter {
+    position:fixed; 
+    top:0px; 
+    bottom:0px; 
+    left:0px;
+    right:0px;
+    overflow:hidden; 
+    padding:0; 
+    margin:0; 
+    background-color:#000; 
+    filter:alpha(opacity=50); 
+    opacity:0.5; 
+    z-index:1000; 
+}#processMessage { 
+    position: fixed; 
+    top:30%; 
+    left:40%;
+    padding:10px; 
+    width:200px; 
+    z-index:1001; 
+    background-color:#fff;
+    border:solid 1px #000;
+    font-family:Arial;
+    font-size:13px;
+    font-weight:bold;
+      
+    
+}

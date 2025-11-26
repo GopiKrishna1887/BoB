@@ -1,0 +1,326 @@
+body
+{
+background-color: #FFFEED;
+margin-bottom:0px;
+margin-left:0px;
+margin-right:0px;
+margin-top:0px;
+FONT-SIZE: 12px; COLOR: #333333;  font-family: arial, Helvetica, sans-serif; font-weight:normal
+}
+table
+{
+font-family:arial;
+font-size:12px;
+color:#3C3C3C
+}
+.maintable
+{
+width:100%;
+height:100%;
+}
+.banner
+{
+background-color: #65B12A; height:73px; border-bottom: 5px solid #D4D3C8;
+background-image:url(new_ban_POB.jpg); background-position:right; background-repeat:no-repeat
+}
+.shadow
+{
+height:73px; background-image:url(shadow_POB.gif); background-position:top center; background-repeat:no-repeat
+}
+.header
+{
+ text-align: left;height:35px; background-image:url(dot_new_POB.gif); background-position:bottom; background-repeat:repeat-x; font-family: georgia; font-size: 17px; color:#F19606
+}
+.scon
+{
+height:25px; border-bottom: 1px solid #CCCFD9; font-size:12px; font-weight: bold
+}
+.logo
+{
+background-image:url(ll_POB.png); background-position:left; background-repeat:no-repeat;
+}
+.side1
+{
+background-image:url(side1.gif); background-position:right; background-repeat:no-repeat
+}
+.whitetag {
+	FONT-SIZE: 12px; COLOR: #ffffff; FONT-FAMILY: arial; font-weight:normal
+}
+.text {
+	FONT-SIZE: 11px; COLOR: #333333; FONT-FAMILY: arial; font-weight:normal
+}
+.bottomtext {
+	FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: arial; font-weight:normal
+}
+
+.wlink {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #fff; text-transform:normal; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.wlink:link {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #fff; text-transform:normal; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.wlink:visited {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #fff; text-transform:normal; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.wlink:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #fff; text-transform:normal; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.link {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #333333; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.link:link {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #333333; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.link:visited {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #333333; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.link:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #336699; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.rlink {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #F00505; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.rlink:link {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #F00505; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.rlink:visited {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #F00505; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.rlink:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 12px; COLOR: #F00505; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: underline
+}
+.bluelink {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #2880D1; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.bluelink:link {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #2880D1; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.bluelink:visited {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #2880D1; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.bluelink:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #333333; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; text-decoration:underline
+}
+.textbox {
+	BORDER-RIGHT: #AFAFAF 1px solid; 
+	BORDER-TOP: #AFAFAF 1px solid; 
+	FONT-SIZE: 12px; 
+	VERTICAL-ALIGN: middle; 
+	BORDER-LEFT: #AFAFAF 1px solid; 
+	COLOR: #333333; 
+	BORDER-BOTTOM: 1px solid #AFAFAF; 
+	FONT-FAMILY: arial; 
+	background-color:#fff; 
+	
+	padding:2px
+	
+}
+.textarea {
+	BORDER-RIGHT: #AFAFAF 1px solid; 
+	BORDER-TOP: #AFAFAF 1px solid; 
+	FONT-SIZE: 12px; 
+	VERTICAL-ALIGN: middle; 
+	BORDER-LEFT: #AFAFAF 1px solid; 
+	COLOR: #333333; 
+	BORDER-BOTTOM: 1px solid #AFAFAF; 
+	FONT-FAMILY: arial; 
+	background-color:#fff; 
+	
+	padding:2px
+	
+}
+.listbox {
+	BORDER-RIGHT: #AFAFAF 1px solid; 
+	BORDER-TOP: #AFAFAF 1px solid; 
+	FONT-SIZE: 12px; 
+	VERTICAL-ALIGN: middle; 
+	BORDER-LEFT: #AFAFAF 1px solid; 
+	COLOR: #333333; 
+	BORDER-BOTTOM: #AFAFAF 1px solid #AFAFAF; 
+	FONT-FAMILY: arial; 
+	background-color:#fff; 
+	height:18px;
+	}
+.loginbutt {
+BORDER-RIGHT: #4E9FC2 1px solid; 
+	BORDER-TOP: #7A682C 0px solid; 
+	FONT-SIZE: 8pt; 
+	VERTICAL-ALIGN: middle; 
+	BORDER-LEFT: #7A682C 0px solid; 
+	BORDER-BOTTOM: #4E9FC2 1px solid; 
+	FONT-FAMILY: arial; 
+	height:20px; 
+	background-color:#7CCEF2; 
+	color:#333; 
+	font-weight: bold;
+	padding: 2px
+}
+.butt {
+	BORDER-RIGHT: #4E9FC2 1px solid; 
+	BORDER-TOP: #7A682C 0px solid; 
+	FONT-SIZE: 9pt; 
+	VERTICAL-ALIGN: middle; 
+	BORDER-LEFT: #7A682C 0px solid; 
+	BORDER-BOTTOM: #4E9FC2 1px solid; 
+	FONT-FAMILY: arial; 
+	padding-top: 4px;	padding-left: 4px;	padding-right: 3px;	padding-bottom: 3px;
+	background-color:#7CCEF2; 
+	color:#333; 
+	font-weight: bold; text-align: center;
+	background-repeat:no-repeat;
+	background-position: right;
+}
+.button {
+	border: 0px; background-image:url(but_POB.gif); background-repeat:no-repeat;
+	
+	 FONT-SIZE: 10pt; VERTICAL-ALIGN: middle; FONT-FAMILY: arial; height:34px; width: 144px; color:#000; font-weight: normal
+}
+.hdot
+{
+background-image:url(h_dot.gif);  BACKGROUND-REPEAT: repeat-x
+}
+.vdot
+{
+background-image:url(v_dot.gif);  BACKGROUND-REPEAT: repeat-y
+}
+.ban
+{
+ background-image:url(banner_POB.jpg); background-repeat: no-repeat; background-position: center center;
+background-color: #ffffff; height:145px; padding:10px;
+ }
+ .bannerbg
+{
+ background-color: #D42A1D;
+ background-image:url(red_bricks.gif); background-position: bottom right; background-repeat:no-repeat;
+ border-top: 1px dotted #ACACAC; border-bottom:1px dotted #ACACAC;
+ }
+ .footer
+ {
+ background-color:#3D3D38;
+ height: 70px; background-image:url(footer_im_POB.png); background-position: top; background-repeat:repeat-x;
+ }
+
+.tb
+{
+background-color:#CBB97D;
+font-family: Arial, Helvetica, sans-serif;
+font-size:12px;
+color:#000;
+}
+.tr
+{
+background-color: #E3D4A1;
+}
+.td
+{
+background-color:#EFECD4;
+}
+.bodybg
+{
+height:100%; background-color: #EDEDED;
+}
+.tdbg
+{
+background-color:#fff; padding:5px;
+}
+ 
+
+#pic {
+	background-color: #FFFFFF;
+	left: 0px;
+	position: relative;
+	top: 10px;
+	width: 74px;
+}
+
+#pic a .large {
+	border: 0px;
+	display: block;
+	height: 1px;
+	left: -1px;
+	position: absolute;
+	top: -1px;
+	width: 1px;
+}
+
+#pic a img {
+	border: 0;
+}
+
+#pic a.p1, #pic a.p1:visited {
+	background: #FFFFFF;
+	border: 1px solid #999999;
+	display: block;
+	height: 56px;
+	left: 0;
+	text-decoration: none;
+	top: 0;
+	width: 74px;
+}
+
+#pic a.p1:hover {
+	background-color: #8C97A3;
+	color: #000000;
+	text-decoration: none;
+}
+
+#pic a.p1:hover .large {
+	border: 1px solid #999999;
+	display: block;
+	height: 274px;
+	left: 0px;
+	position: absolute;
+	top: 60px;
+	width: 366px;
+}
+.award {
+	border: 0px; background-image:url(award_POB.jpg); background-repeat:no-repeat; height: 533px; width: 737px
+	}
+	.awardfont {
+	font-family: georgia;
+font-size:20px;
+color:#000;
+	}
+
+
+.bor1
+{
+background-color: #E6B54D;
+border: 1px solid #B68212;
+font-family: arial;
+font-size:12px;
+color: #ffffff
+}
+.bor2
+{
+background-color: #EECF9F;
+border: 1px solid #D0A668;
+font-family: arial;
+font-size:12px;
+color: #000000;
+
+}
+.bor3
+{
+background-color: #D7D3BC;
+border: 1px solid #BBB6AE;
+font-family: arial;
+font-size:11px;
+color: #000000;
+height: 24px
+}
+.newlink {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #ff0000; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: underline
+}
+.newlink:link {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #ff0000; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: underline
+}
+.newlink:visited {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #ff0000; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; TEXT-DECORATION: underline
+}
+.newlink:hover {
+	FONT-WEIGHT: bold; FONT-SIZE: 12px; COLOR: #000000; FONT-STYLE: normal; FONT-FAMILY: arial; FONT-VARIANT: normal; text-decoration:underline
+}
+
+
+

@@ -1,0 +1,37 @@
+.maintext01 {
+	FONT-SIZE: 11px; COLOR: #666666; FONT-FAMILY: tahoma
+}
+.maintext03 {
+	FONT-SIZE: 11px; COLOR: #ffffff; FONT-FAMILY: tahoma
+}
+.maintext04 {
+	FONT-SIZE: 11px; COLOR: #666666; FONT-FAMILY: tahoma
+}
+.maintext02 {
+	FONT-SIZE: 11px; COLOR: #666666; FONT-FAMILY: tahoma
+}
+.invalid {
+	FONT-SIZE: 11px; COLOR: #ff6600; FONT-FAMILY: tahoma; font-weight: none
+}
+.whitetext {
+	FONT-SIZE: 10px; COLOR: #ffffff; FONT-FAMILY: tahoma; font-weight: bold
+}
+
+.sitelink {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #8EF100; FONT-STYLE: normal; FONT-FAMILY: tahoma; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.sitelink:link {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #8EF100; FONT-STYLE: normal; FONT-FAMILY: tahoma; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.sitelink:visited {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #8EF100; FONT-STYLE: normal; FONT-FAMILY: tahoma; FONT-VARIANT: normal; TEXT-DECORATION: none
+}
+.sitelink:hover {
+	FONT-WEIGHT: normal; FONT-SIZE: 11px; COLOR: #8EF100; FONT-STYLE: normal; FONT-FAMILY: tahoma; FONT-VARIANT: normal; text-decoration:underline
+}
+.tfield1 {
+	BORDER-RIGHT: #777777 1px solid; BORDER-TOP: #777777 1px solid; FONT-SIZE: 11px; BORDER-LEFT: #777777 1px solid; WIDTH: 80px; BORDER-BOTTOM: #777777 1px solid; FONT-FAMILY: MS sans-serif, Arial, Verdana, Helvetica; HEIGHT: 15px
+}
+.aw-section {
+	BORDER-RIGHT: #fff 5px solid; PADDING-RIGHT: 10px; BORDER-TOP: #fff 5px solid; PADDING-LEFT: 10px; BACKGROUND: #E2E1F2; FILTER: progid:DXImageTransform.Microsoft.Shadow(color='#e2decd', Direction=135, Strength=5); PADDING-BOTTOM: 0px; MARGIN: 0px 0px 15px; BORDER-LEFT: #fff 5px solid; WIDTH: 80%; LINE-HEIGHT: 1em; PADDING-TOP: 0px; BORDER-BOTTOM: #fff 5px solid; font-family:trebuchet ms; font-size: 12px;
+}

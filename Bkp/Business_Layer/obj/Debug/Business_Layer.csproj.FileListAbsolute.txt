@@ -1,0 +1,111 @@
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\Business_Layer.dll
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\Business_Layer.pdb
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\DataAcess_Layer.dll
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Debug\Business_Layer.dll
+F:\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\Business_Layer.dll
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Debug\Business_Layer.dll
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.dll
+D:\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.dll
+D:\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.dll
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.dll
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.dll
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.dll
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.dll
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\HRServices\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\HRServices\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.dll
+D:\HRServices\mySiteHRApps\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Debug\Business_Layer.dll
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\HRServices_11022019\SourceCode\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\HRServices_11022019\SourceCode\Business_Layer\obj\Debug\Business_Layer.dll
+D:\HRServices_11022019\SourceCode\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\HRServices_25032019\Business_Layer\bin\Debug\Business_Layer.dll
+D:\HRServices_25032019\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\HRServices_25032019\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\HRServices_25032019\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\HRServices_25032019\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\HRServices_25032019\Business_Layer\obj\Debug\Business_Layer.dll
+D:\HRServices_25032019\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\Ramya\HRServices\Business_Layer\bin\Debug\Business_Layer.dll
+D:\Ramya\HRServices\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\Ramya\HRServices\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\Ramya\HRServices\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\Ramya\HRServices\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\Ramya\HRServices\Business_Layer\obj\Debug\Business_Layer.dll
+D:\Ramya\HRServices\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\Business_Layer.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\mscorlib.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\System.Net.Http.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\System.Net.Http.xml
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\normidna.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\normnfc.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\normnfd.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\normnfkc.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Debug\normnfkd.nlp
+D:\Kiran\BoB_NPS\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+D:\Kiran\BoB_NPS\Business_Layer\obj\Debug\Business_Layer.dll
+D:\Kiran\BoB_NPS\Business_Layer\obj\Debug\Business_Layer.pdb
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Debug\Business_Layer.dll
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Debug\Business_Layer.pdb
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Debug\DataAcess_Layer.dll
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+\\172.17.1.201\BoB_NPS\Business_Layer\obj\Debug\Business_Layer.csprojResolveAssemblyReference.cache
+\\172.17.1.201\BoB_NPS\Business_Layer\obj\Debug\Business_Layer.dll
+\\172.17.1.201\BoB_NPS\Business_Layer\obj\Debug\Business_Layer.pdb
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\bin\Debug\Business_Layer.dll
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\bin\Debug\Business_Layer.pdb
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\bin\Debug\DataAcess_Layer.dll
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\obj\Debug\Business_Layer.csprojAssemblyReference.cache
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\obj\Debug\Business_Layer.csproj.CoreCompileInputs.cache
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\obj\Debug\Business_Layer.csproj.CopyComplete
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\obj\Debug\Business_Layer.dll
+E:\Arvind- Cyient\HR Apps\Story\framwork_upgrade_4.8\bob4.8\Business_Layer\obj\Debug\Business_Layer.pdb
+C:\Users\ansible\Source\Repos\bob\Business_Layer\bin\Debug\Business_Layer.dll
+C:\Users\ansible\Source\Repos\bob\Business_Layer\bin\Debug\Business_Layer.pdb
+C:\Users\ansible\Source\Repos\bob\Business_Layer\bin\Debug\DataAcess_Layer.dll
+C:\Users\ansible\Source\Repos\bob\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+C:\Users\ansible\Source\Repos\bob\Business_Layer\obj\Debug\Business_Layer.csproj.CoreCompileInputs.cache
+C:\Users\ansible\Source\Repos\bob\Business_Layer\obj\Debug\Business_Layer.csproj.CopyComplete
+C:\Users\ansible\Source\Repos\bob\Business_Layer\obj\Debug\Business_Layer.dll
+C:\Users\ansible\Source\Repos\bob\Business_Layer\obj\Debug\Business_Layer.pdb
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\bin\Debug\Business_Layer.dll
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\bin\Debug\Business_Layer.pdb
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\bin\Debug\DataAcess_Layer.dll
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\bin\Debug\DataAcess_Layer.pdb
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\obj\Debug\Business_Layer.csproj.AssemblyReference.cache
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\obj\Debug\Business_Layer.csproj.CoreCompileInputs.cache
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\obj\Debug\Business_Layer.csproj.CopyComplete
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\obj\Debug\Business_Layer.dll
+D:\Jenkins\workspace\PROD\HRAPPS\BoB\Business_Layer\obj\Debug\Business_Layer.pdb

@@ -1,0 +1,64 @@
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Release\Business_Layer.dll
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Release\Business_Layer.pdb
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Release\Business_Layer.dll
+D:\F-drive data\HRonline_10082018\HrOnline\Leave_Attendance\Leave_Attendance\Business_Layer\obj\Release\Business_Layer.pdb
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Release\Business_Layer.dll
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Release\Business_Layer.pdb
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.dll
+D:\mysitehr_Backup_12102018\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.pdb
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Release\Business_Layer.dll
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Release\Business_Layer.pdb
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.dll
+D:\LeaveAttendance06022019\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.pdb
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Release\Business_Layer.dll
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Release\Business_Layer.pdb
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\HRServices\mySiteHRApps\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\HRServices\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\HRServices\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.dll
+D:\HRServices\mySiteHRApps\Business_Layer\obj\Release\Business_Layer.pdb
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Release\Business_Layer.dll
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Release\Business_Layer.pdb
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\HRServices_11022019\SourceCode\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\HRServices_11022019\SourceCode\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\HRServices_11022019\SourceCode\Business_Layer\obj\Release\Business_Layer.dll
+D:\HRServices_11022019\SourceCode\Business_Layer\obj\Release\Business_Layer.pdb
+D:\HRServices_25032019\Business_Layer\bin\Release\Business_Layer.dll
+D:\HRServices_25032019\Business_Layer\bin\Release\Business_Layer.pdb
+D:\HRServices_25032019\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\HRServices_25032019\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\HRServices_25032019\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\HRServices_25032019\Business_Layer\obj\Release\Business_Layer.dll
+D:\HRServices_25032019\Business_Layer\obj\Release\Business_Layer.pdb
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\Business_Layer.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\Business_Layer.pdb
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\DataAcess_Layer.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\mscorlib.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\System.Net.Http.dll
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\DataAcess_Layer.pdb
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\System.Net.Http.xml
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\normidna.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\normnfc.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\normnfd.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\normnfkc.nlp
+D:\Kiran\BoB_NPS\Business_Layer\bin\Release\normnfkd.nlp
+D:\Kiran\BoB_NPS\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+D:\Kiran\BoB_NPS\Business_Layer\obj\Release\Business_Layer.dll
+D:\Kiran\BoB_NPS\Business_Layer\obj\Release\Business_Layer.pdb
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Release\Business_Layer.dll
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Release\Business_Layer.pdb
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Release\DataAcess_Layer.dll
+\\172.17.1.201\BoB_NPS\Business_Layer\bin\Release\DataAcess_Layer.pdb
+\\172.17.1.201\BoB_NPS\Business_Layer\obj\Release\Business_Layer.csprojResolveAssemblyReference.cache
+\\172.17.1.201\BoB_NPS\Business_Layer\obj\Release\Business_Layer.dll
+\\172.17.1.201\BoB_NPS\Business_Layer\obj\Release\Business_Layer.pdb

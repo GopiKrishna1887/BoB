@@ -1,0 +1,63 @@
+BODY
+{
+    MARGIN-LEFT: 0px
+}
+.mainFolderBox
+{
+    COLOR: green;
+    FONT-FAMILY: serif;
+    FONT-SIZE: small;
+    FONT-WEIGHT: bold;
+    font-color: blue
+}
+.mainFolderLine
+{
+    COLOR: white;
+    TEXT-DECORATION: none
+}
+.mainFolderLineMouseOver
+{
+    COLOR: red;
+    TEXT-DECORATION: none
+}
+.subFolderBox
+{
+    COLOR: #000000;
+    FONT-FAMILY: serif;
+    FONT-SIZE: large;
+    FONT-WEIGHT: bold
+}
+.subFolderLine
+{
+    COLOR: white;
+    TEXT-DECORATION: none
+}
+.subFolderLineMouseOver
+{
+    COLOR: red;
+    TEXT-DECORATION: none
+}
+.linkBox
+{
+    COLOR: yellow
+}
+.linkLine
+{
+    COLOR: #8DE8FF;
+    FONT-FAMILY: Trebuchet MS;
+    FONT-SIZE: 8pt
+}
+.linkLineMouseOver
+{
+    COLOR: #FFFFFF;
+    FONT-FAMILY: Trebuchet MS;
+    FONT-SIZE: 8pt;
+    TEXT-DECORATION: underline
+}
+A
+{
+    COLOR: #3a6ea5;
+    FONT-FAMILY: Verdana;
+    FONT-SIZE:10pt;
+    TEXT-DECORATION: none
+}

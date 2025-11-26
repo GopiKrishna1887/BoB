@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BOB", "BOB\Leave_Attendance.csproj", "{A052B0B7-556F-4339-911A-47CFC9AFCF89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Business_Layer", "Business_Layer\Business_Layer.csproj", "{16B8B012-5D51-489F-8AAB-04D73BF7D5F0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Common_methods", "Common_methods\Common_methods.csproj", "{5A31B1DB-2CF0-49A5-8EC1-9B4A5BC9F717}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataAcess_Layer", "DataAcess_Layer\DataAcess_Layer.csproj", "{977D7120-9DFC-43D0-9B79-F1C491735E07}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A052B0B7-556F-4339-911A-47CFC9AFCF89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A052B0B7-556F-4339-911A-47CFC9AFCF89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A052B0B7-556F-4339-911A-47CFC9AFCF89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A052B0B7-556F-4339-911A-47CFC9AFCF89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{16B8B012-5D51-489F-8AAB-04D73BF7D5F0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{16B8B012-5D51-489F-8AAB-04D73BF7D5F0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{16B8B012-5D51-489F-8AAB-04D73BF7D5F0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{16B8B012-5D51-489F-8AAB-04D73BF7D5F0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A31B1DB-2CF0-49A5-8EC1-9B4A5BC9F717}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A31B1DB-2CF0-49A5-8EC1-9B4A5BC9F717}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A31B1DB-2CF0-49A5-8EC1-9B4A5BC9F717}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A31B1DB-2CF0-49A5-8EC1-9B4A5BC9F717}.Release|Any CPU.Build.0 = Release|Any CPU
+		{977D7120-9DFC-43D0-9B79-F1C491735E07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{977D7120-9DFC-43D0-9B79-F1C491735E07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{977D7120-9DFC-43D0-9B79-F1C491735E07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{977D7120-9DFC-43D0-9B79-F1C491735E07}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

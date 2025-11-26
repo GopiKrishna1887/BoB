@@ -1,0 +1,58 @@
+/* CSS Document */
+
+body
+{
+background-color: #EBEFF2;
+margin-bottom:0px;
+margin-left:0px;
+margin-right:0px;
+margin-top:0px;
+FONT-SIZE: 11px; COLOR: #333333; FONT-FAMILY: arial; font-weight:normal
+}
+.header
+{
+height:25px;
+border-bottom: 2px solid #306898; border-left: 6px solid #306898;
+padding-left:10px;
+font-family: arial;
+font-size:11px;
+color:#000;
+font-weight: bold
+}
+.tb
+{
+background-color:#AEAEAE;
+font-family:arial;
+font-size:11px;
+color:#000
+}
+.tr
+{
+background-color: #c1c1c1;
+}
+.td
+{
+background-color:#fff;
+}
+.butt {
+	BORDER: #676E75 1px solid; 
+	FONT-SIZE: 11px; 
+	FONT-FAMILY: arial; 
+	height:20px; 
+	background-color:#FAEEB1; 
+	color:#000000; 
+	background-image:url(../images/excel_icon.gif); background-position: left; background-repeat:no-repeat; padding-left:4px
+	
+}
+.butt2 {
+	BORDER: #676E75 1px solid; 
+	FONT-SIZE: 11px; 
+	FONT-FAMILY: arial; 
+	height:20px; 
+	background-color:#FAEEB1; 
+	color:#000000; 
+	
+}
+.text{
+	FONT-SIZE: 11px; COLOR: #333333; FONT-FAMILY: arial; font-weight:bold; 
+}

@@ -1,0 +1,66 @@
+.IE {
+	CURSOR: hand; FONT-FAMILY: verdana, Arial, Helvetica, sans-serif; FONT-SIZE: 8pt; FONT-STYLE: normal; FONT-VARIANT: normal; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+.clarIE {
+	COLOR: white; CURSOR: hand; FONT-FAMILY: Arial, Verdana, Helvetica, sans-serif; FONT-SIZE: xx-small; FONT-STYLE: normal; FONT-VARIANT: normal; FONT-WEIGHT: bold; TEXT-DECORATION: none
+}
+
+A:link {
+	COLOR: #0000FF
+}
+A:visited {
+	COLOR: #0000FF
+}
+A:hover {
+	COLOR: #ff9900; TEXT-DECORATION: underline
+}
+STYLE FPROLLOVERSTYLEa:hover {
+	COLOR: #ff9900
+}
+.mtt {
+	FONT-SIZE: 11px; COLOR: #000000; FONT-FAMILY: trebuchet ms
+}
+.IE
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: 8pt;
+    CURSOR: hand;
+    FONT-STYLE: normal;
+    FONT-FAMILY: verdana, Arial, Helvetica, sans-serif;
+    FONT-VARIANT: normal;
+    TEXT-DECORATION: none
+}
+.clarIE
+{
+    FONT-WEIGHT: bold;
+    FONT-SIZE: xx-small;
+    CURSOR: hand;
+    COLOR: white;
+    FONT-STYLE: normal;
+    FONT-FAMILY: Arial, Verdana, Helvetica, sans-serif;
+    FONT-VARIANT: normal;
+    TEXT-DECORATION: none
+}
+A:link
+{
+    COLOR: #0000ff
+}
+A:visited
+{
+    COLOR: #0000ff
+}
+A:hover
+{
+    COLOR: #ff9900;
+    TEXT-DECORATION: underline
+}
+STYLE FPROLLOVERSTYLEa:hover
+{
+    COLOR: #ff9900
+}
+.clstd
+{
+    FONT-SIZE: 10pt;
+    COLOR: black;
+    FONT-FAMILY: Verdana
+}

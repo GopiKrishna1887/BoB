@@ -1,0 +1,1085 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props" Condition="Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A052B0B7-556F-4339-911A-47CFC9AFCF89}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Leave_Attendance</RootNamespace>
+    <AssemblyName>Leave_Attendance</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TargetFrameworkProfile />
+    <Use64BitIISExpress />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\..\..\HrOnlineAppl\HrOnlineAppl\bin\AjaxControlToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.Agent.Intercept, Version=2.4.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Agent.Intercept.2.4.0\lib\net45\Microsoft.AI.Agent.Intercept.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.DependencyCollector, Version=2.9.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.9.0\lib\net45\Microsoft.AI.DependencyCollector.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.PerfCounterCollector, Version=2.9.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.9.0\lib\net45\Microsoft.AI.PerfCounterCollector.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.ServerTelemetryChannel, Version=2.9.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.9.0\lib\net45\Microsoft.AI.ServerTelemetryChannel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.Web, Version=2.9.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Web.2.9.0\lib\net45\Microsoft.AI.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AI.WindowsServer, Version=2.9.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.2.9.0\lib\net45\Microsoft.AI.WindowsServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.ApplicationInsights, Version=2.21.0.429, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.2.21.0\lib\net46\Microsoft.ApplicationInsights.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.TelemetryCorrelation, Version=1.0.5.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.AspNet.TelemetryCorrelation.1.0.5\lib\net45\Microsoft.AspNet.TelemetryCorrelation.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Diagnostics.DiagnosticSource, Version=5.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Diagnostics.DiagnosticSource.5.0.0\lib\net46\System.Diagnostics.DiagnosticSource.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Memory, Version=4.0.1.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Memory.4.5.4\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Caching" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=5.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.5.0.0\lib\net45\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Associate_Search.aspx" />
+    <Content Include="Attendance_Report.aspx" />
+    <Content Include="Attendance_Report_Master.aspx" />
+    <Content Include="css_new\app.css" />
+    <Content Include="css_new\bootstrap.css" />
+    <Content Include="css_new\Calendar.css" />
+    <Content Include="css_new\custom.css" />
+    <Content Include="css_new\font-awesome.css" />
+    <Content Include="css_new\ie.css" />
+    <Content Include="css_new\pikaday.css" />
+    <Content Include="css_new\print.css" />
+    <Content Include="e-card_2016.aspx" />
+    <Content Include="ErrMsg.aspx" />
+    <Content Include="images\1.gif" />
+    <Content Include="images\2.gif" />
+    <Content Include="images\25-1.gif" />
+    <Content Include="images\3.gif" />
+    <Content Include="images\accept1.gif" />
+    <Content Include="images\accept1_over.gif" />
+    <Content Include="images\actionrequired.gif" />
+    <Content Include="images\add.gif" />
+    <Content Include="images\add1.gif" />
+    <Content Include="images\add1_over.gif" />
+    <Content Include="images\admin_but.gif" />
+    <Content Include="images\ajax-loader.gif" />
+    <Content Include="images\ajax-loader1.gif" />
+    <Content Include="images\ajax-loader2.gif" />
+    <Content Include="images\animate.js" />
+    <Content Include="images\animate1.gif" />
+    <Content Include="images\approve1.gif" />
+    <Content Include="images\approve1_over.gif" />
+    <Content Include="images\arr1.gif" />
+    <Content Include="images\arrow.gif" />
+    <Content Include="images\arrow_icon.gif" />
+    <Content Include="images\arrow_icon1.gif" />
+    <Content Include="images\arrow_icon2.gif" />
+    <Content Include="images\arrow_icon3.gif" />
+    <Content Include="images\arrow_l.gif" />
+    <Content Include="images\arrow_r.gif" />
+    <Content Include="images\ASAT.gif" />
+    <Content Include="images\asat.swf" />
+    <Content Include="images\ASAT2.gif" />
+    <Content Include="images\asat_help.jpg" />
+    <Content Include="images\associate_but.gif" />
+    <Content Include="images\asso_but.gif" />
+    <Content Include="images\att_but.gif" />
+    <Content Include="images\awards_but1.gif" />
+    <Content Include="images\awards_but2.gif" />
+    <Content Include="images\award_but.gif" />
+    <Content Include="images\back1.gif" />
+    <Content Include="images\back1_over.gif" />
+    <Content Include="images\banner.jpg" />
+    <Content Include="images\banner123.gif" />
+    <Content Include="images\banner2.jpg" />
+    <Content Include="images\banner_old.jpg" />
+    <Content Include="images\bd15057_.gif" />
+    <Content Include="images\bd21481_.gif" />
+    <Content Include="images\bg1.gif" />
+    <Content Include="images\bg2.gif" />
+    <Content Include="images\bg_007.gif" />
+    <Content Include="images\bg_1.gif" />
+    <Content Include="images\bg_123.gif" />
+    <Content Include="images\bg_2.gif" />
+    <Content Include="images\bg_321.gif" />
+    <Content Include="images\bHARAT.bmp" />
+    <Content Include="images\birthday.gif" />
+    <Content Include="images\birthday_c.gif" />
+    <Content Include="images\birthday_old.gif" />
+    <Content Include="images\birth_icon.gif" />
+    <Content Include="images\book.jpg" />
+    <Content Include="images\bottom-left1.gif" />
+    <Content Include="images\bottom-left2.gif" />
+    <Content Include="images\bottom-right1.gif" />
+    <Content Include="images\bottom_line.gif" />
+    <Content Include="images\building.gif" />
+    <Content Include="images\bulletin.gif" />
+    <Content Include="images\bulletin_board.gif" />
+    <Content Include="images\bvqi2.gif" />
+    <Content Include="images\b_admin.gif" />
+    <Content Include="images\b_admn.gif" />
+    <Content Include="images\b_admn1.gif" />
+    <Content Include="images\b_approve.gif" />
+    <Content Include="images\b_approve_over.gif" />
+    <Content Include="images\b_apprv.gif" />
+    <Content Include="images\b_apprv1.gif" />
+    <Content Include="images\b_associateinfo.gif" />
+    <Content Include="images\b_associateinfo1.gif" />
+    <Content Include="images\b_attn_regulars1.gif" />
+    <Content Include="images\b_cancel.gif" />
+    <Content Include="images\b_cancel1.gif" />
+    <Content Include="images\b_cancel_app.gif" />
+    <Content Include="images\b_cancel_app_over.gif" />
+    <Content Include="images\b_cancel_over.gif" />
+    <Content Include="images\b_cancel_over1.gif" />
+    <Content Include="images\b_cms1.gif" />
+    <Content Include="images\b_delete.gif" />
+    <Content Include="images\b_delete_over.gif" />
+    <Content Include="images\b_delete_rollover.gif" />
+    <Content Include="images\b_delete_static.gif" />
+    <Content Include="images\b_dot.gif" />
+    <Content Include="images\b_edu_details.gif" />
+    <Content Include="images\b_edu_details_r.gif" />
+    <Content Include="images\b_excel.gif" />
+    <Content Include="images\b_excel_over.gif" />
+    <Content Include="images\b_forms.gif" />
+    <Content Include="images\b_forms1.gif" />
+    <Content Include="images\b_generate_pis.gif" />
+    <Content Include="images\b_generate_pis_over.gif" />
+    <Content Include="images\b_generate_pis_rollover.gif" />
+    <Content Include="images\b_generate_pis_static.gif" />
+    <Content Include="images\b_go3.gif" />
+    <Content Include="images\b_go3_over.gif" />
+    <Content Include="images\b_help.gif" />
+    <Content Include="images\b_help_over.gif" />
+    <Content Include="images\b_home.gif" />
+    <Content Include="images\b_home1.gif" />
+    <Content Include="images\b_home_over.gif" />
+    <Content Include="images\b_internal_procedures.gif" />
+    <Content Include="images\b_jobopenings.gif" />
+    <Content Include="images\b_leavemanager.gif" />
+    <Content Include="images\b_leavemanager1.gif" />
+    <Content Include="images\b_leavemanager_old.gif" />
+    <Content Include="images\b_ok.gif" />
+    <Content Include="images\b_ok_over.gif" />
+    <Content Include="images\b_onboard.gif" />
+    <Content Include="images\b_onboard1.gif" />
+    <Content Include="images\b_organogram.gif" />
+    <Content Include="images\b_organogram1.gif" />
+    <Content Include="images\b_per_details.gif" />
+    <Content Include="images\b_per_details_r.gif" />
+    <Content Include="images\b_phone.gif" />
+    <Content Include="images\b_policies.gif" />
+    <Content Include="images\b_policies1.gif" />
+    <Content Include="images\b_print.gif" />
+    <Content Include="images\b_print_over.gif" />
+    <Content Include="images\b_recruitment1.gif" />
+    <Content Include="images\b_reject.gif" />
+    <Content Include="images\b_reject_over.gif" />
+    <Content Include="images\b_reset.gif" />
+    <Content Include="images\b_reset1.gif" />
+    <Content Include="images\b_reset_over.gif" />
+    <Content Include="images\b_select.gif" />
+    <Content Include="images\b_selectall.gif" />
+    <Content Include="images\b_selectall_over.gif" />
+    <Content Include="images\b_select_over.gif" />
+    <Content Include="images\b_select_rollover.gif" />
+    <Content Include="images\b_select_static.gif" />
+    <Content Include="images\b_signout.gif" />
+    <Content Include="images\b_skill_details.gif" />
+    <Content Include="images\b_skill_details_r.gif" />
+    <Content Include="images\b_submit.gif" />
+    <Content Include="images\b_submit1.gif" />
+    <Content Include="images\b_submit_over.gif" />
+    <Content Include="images\b_submit_over1.gif" />
+    <Content Include="images\b_suggestions.gif" />
+    <Content Include="images\b_support.gif" />
+    <Content Include="images\b_topspace1.gif" />
+    <Content Include="images\b_topspace2.gif" />
+    <Content Include="images\b_training.gif" />
+    <Content Include="images\b_training1.gif" />
+    <Content Include="images\b_view.gif" />
+    <Content Include="images\b_viewgri.gif" />
+    <Content Include="images\b_viewgri_over.gif" />
+    <Content Include="images\b_view_over.gif" />
+    <Content Include="images\cake2.gif" />
+    <Content Include="images\calbr1.gif" />
+    <Content Include="images\calendar.gif" />
+    <Content Include="images\calendar1.gif" />
+    <Content Include="images\calendar2.gif" />
+    <Content Include="images\calendar_new.gif" />
+    <Content Include="images\calendar_over.gif" />
+    <Content Include="images\cancel1.gif" />
+    <Content Include="images\cancel1_leave.gif" />
+    <Content Include="images\cancel1_leave_over.gif" />
+    <Content Include="images\cancel1_over.gif" />
+    <Content Include="images\cancel_appl.gif" />
+    <Content Include="images\cancel_appl_over.gif" />
+    <Content Include="images\career_but1.gif" />
+    <Content Include="images\career_but2.gif" />
+    <Content Include="images\cemetry.jpg" />
+    <Content Include="images\checked.gif" />
+    <Content Include="images\cl.gif" />
+    <Content Include="images\close1.gif" />
+    <Content Include="images\close1_over.gif" />
+    <Content Include="images\cmmlevel5.gif" />
+    <Content Include="images\cmm_i.gif" />
+    <Content Include="images\comments_but1.gif" />
+    <Content Include="images\comments_but2.gif" />
+    <Content Include="images\CommonGrid.js" />
+    <Content Include="images\CommonValidations.js" />
+    <Content Include="images\communication.gif" />
+    <Content Include="images\coupon.gif" />
+    <Content Include="images\cr.gif" />
+    <Content Include="images\cv_stat.jpg" />
+    <Content Include="images\cv_stat_over.jpg" />
+    <Content Include="images\cv_stat_r.jpg" />
+    <Content Include="images\cv_stat_s.jpg" />
+    <Content Include="images\dec.gif" />
+    <Content Include="images\delete.gif" />
+    <Content Include="images\delete1.gif" />
+    <Content Include="images\delete1_over.gif" />
+    <Content Include="images\details1.gif" />
+    <Content Include="images\details1_over.gif" />
+    <Content Include="images\domestic_travel.gif" />
+    <Content Include="images\dot.gif" />
+    <Content Include="images\drafting_modelling.gif" />
+    <Content Include="images\e-card.gif" />
+    <Content Include="images\e-card2.gif" />
+    <Content Include="images\ecard_new.gif" />
+    <Content Include="images\ecard_new2.gif" />
+    <Content Include="images\edu1.gif" />
+    <Content Include="images\edu2.gif" />
+    <Content Include="images\employee_referal.gif" />
+    <Content Include="images\emp_but1.gif" />
+    <Content Include="images\emp_but2.gif" />
+    <Content Include="images\excel_but.gif" />
+    <Content Include="images\extend_OTP_butt.gif" />
+    <Content Include="images\faq.gif" />
+    <Content Include="images\faq_as1.gif" />
+    <Content Include="images\faq_as10.gif" />
+    <Content Include="images\faq_as11.gif" />
+    <Content Include="images\faq_as12.gif" />
+    <Content Include="images\faq_as13.gif" />
+    <Content Include="images\faq_as14.gif" />
+    <Content Include="images\faq_as15.gif" />
+    <Content Include="images\faq_as16.gif" />
+    <Content Include="images\faq_as17.gif" />
+    <Content Include="images\faq_as18.gif" />
+    <Content Include="images\faq_as2.gif" />
+    <Content Include="images\faq_as3.gif" />
+    <Content Include="images\faq_as4.gif" />
+    <Content Include="images\faq_as5.gif" />
+    <Content Include="images\faq_as6.gif" />
+    <Content Include="images\faq_as7.gif" />
+    <Content Include="images\faq_as8.gif" />
+    <Content Include="images\faq_as9.gif" />
+    <Content Include="images\feedback_but1.gif" />
+    <Content Include="images\feedback_but2.gif" />
+    <Content Include="images\feed_back.gif" />
+    <Content Include="images\feed_back_icon.gif" />
+    <Content Include="images\File.txt" />
+    <Content Include="images\footer_im.png" />
+    <Content Include="images\form-16_but.gif" />
+    <Content Include="images\forward1.gif" />
+    <Content Include="images\forward1_over.gif" />
+    <Content Include="images\gal.gif" />
+    <Content Include="images\gal_big.gif" />
+    <Content Include="images\globe.gif" />
+    <Content Include="images\go1.gif" />
+    <Content Include="images\go2.gif" />
+    <Content Include="images\go3.gif" />
+    <Content Include="images\go_butt.gif" />
+    <Content Include="images\go_butt1.gif" />
+    <Content Include="images\grievance_but.gif" />
+    <Content Include="images\guide_butt1.gif" />
+    <Content Include="images\guide_butt2.gif" />
+    <Content Include="images\guy.gif" />
+    <Content Include="images\guy_big.gif" />
+    <Content Include="images\header.gif" />
+    <Content Include="images\header3.jpg" />
+    <Content Include="images\heart.gif" />
+    <Content Include="images\helpdesk.gif" />
+    <Content Include="images\helptopics.gif" />
+    <Content Include="images\help_desk_butt.gif" />
+    <Content Include="images\hierarchy_chart.jpg" />
+    <Content Include="images\hierarchy_chart1.gif" />
+    <Content Include="images\hrhelpdesk_ani.gif" />
+    <Content Include="images\hronlineani.swf" />
+    <Content Include="images\hr_big.jpg" />
+    <Content Include="images\hr_big1.jpg" />
+    <Content Include="images\hr_big2.jpg" />
+    <Content Include="images\hr_logo.gif" />
+    <Content Include="images\hr_logo15.gif" />
+    <Content Include="images\hr_logo5.gif" />
+    <Content Include="images\hr_online_arrow.gif" />
+    <Content Include="images\hr_small.gif" />
+    <Content Include="images\hr_vision.gif" />
+    <Content Include="images\hr_vision2.gif" />
+    <Content Include="images\hr_vision3.gif" />
+    <Content Include="images\icon1.gif" />
+    <Content Include="images\icon11.gif" />
+    <Content Include="images\icon2.gif" />
+    <Content Include="images\icon22.gif" />
+    <Content Include="images\icon3.gif" />
+    <Content Include="images\icon33.gif" />
+    <Content Include="images\icon4.gif" />
+    <Content Include="images\icon5.gif" />
+    <Content Include="images\icon_add.gif" />
+    <Content Include="images\icon_add1.gif" />
+    <Content Include="images\icon_add2.gif" />
+    <Content Include="images\icon_agreement.gif" />
+    <Content Include="images\icon_apply1.gif" />
+    <Content Include="images\icon_apply2.gif" />
+    <Content Include="images\icon_approve1.gif" />
+    <Content Include="images\icon_approve2.gif" />
+    <Content Include="images\icon_delete.gif" />
+    <Content Include="images\icon_delete1.gif" />
+    <Content Include="images\icon_delete2.gif" />
+    <Content Include="images\icon_delete3.gif" />
+    <Content Include="images\icon_gen_post.gif" />
+    <Content Include="images\icon_gen_post_over.gif" />
+    <Content Include="images\icon_home.gif" />
+    <Content Include="images\icon_home1.gif" />
+    <Content Include="images\icon_home2.gif" />
+    <Content Include="images\icon_modify.gif" />
+    <Content Include="images\icon_modify1.gif" />
+    <Content Include="images\icon_modify2.gif" />
+    <Content Include="images\icon_post1.gif" />
+    <Content Include="images\icon_post2.gif" />
+    <Content Include="images\icon_print1.gif" />
+    <Content Include="images\icon_print2.gif" />
+    <Content Include="images\icon_reject1.gif" />
+    <Content Include="images\icon_reject2.gif" />
+    <Content Include="images\icon_trading.gif" />
+    <Content Include="images\icon_view.gif" />
+    <Content Include="images\image-00.gif" />
+    <Content Include="images\image-01.gif" />
+    <Content Include="images\image-02.gif" />
+    <Content Include="images\image-03.gif" />
+    <Content Include="images\image-04.gif" />
+    <Content Include="images\image-05.gif" />
+    <Content Include="images\image-06.gif" />
+    <Content Include="images\image-07.gif" />
+    <Content Include="images\image-08.gif" />
+    <Content Include="images\image-09.gif" />
+    <Content Include="images\image-10.gif" />
+    <Content Include="images\img1.gif" />
+    <Content Include="images\img2.gif" />
+    <Content Include="images\immigration.gif" />
+    <Content Include="images\immigration.jpg" />
+    <Content Include="images\Info-House copy.jpg" />
+    <Content Include="images\infohouse.gif" />
+    <Content Include="images\infohouse01.swf" />
+    <Content Include="images\infohouse02.swf" />
+    <Content Include="images\infologo1.gif" />
+    <Content Include="images\infologo3.gif" />
+    <Content Include="images\infotech_logo.gif" />
+    <Content Include="images\infotsav.swf" />
+    <Content Include="images\infotsav_new.gif" />
+    <Content Include="images\infotsav_new1.gif" />
+    <Content Include="images\infotsav_new2.gif" />
+    <Content Include="images\infotsav_newImg.gif" />
+    <Content Include="images\infotsav_newImg2.gif" />
+    <Content Include="images\info_logo.jpg" />
+    <Content Include="images\job_stat.jpg" />
+    <Content Include="images\job_stat_over.jpg" />
+    <Content Include="images\job_stat_r.jpg" />
+    <Content Include="images\job_stat_s.jpg" />
+    <Content Include="images\joint1_app.gif" />
+    <Content Include="images\joint1_app_over.gif" />
+    <Content Include="images\jqueryslidemenu.css" />
+    <Content Include="images\jqueryslidemenu_POB.css" />
+    <Content Include="images\kra_but1.gif" />
+    <Content Include="images\kra_but2.gif" />
+    <Content Include="images\leave_but.gif" />
+    <Content Include="images\leave_rules.gif" />
+    <Content Include="images\left-arr.gif" />
+    <Content Include="images\left-bg.gif" />
+    <Content Include="images\Left.bmp" />
+    <Content Include="images\left.gif" />
+    <Content Include="images\line1.gif" />
+    <Content Include="images\linebg.gif" />
+    <Content Include="images\line_tip.gif" />
+    <Content Include="images\ll.png" />
+    <Content Include="images\loader.gif" />
+    <Content Include="images\loading-movie3.gif" />
+    <Content Include="images\loading.gif" />
+    <Content Include="images\loadingAnimation.gif" />
+    <Content Include="images\local_conv.gif" />
+    <Content Include="images\login_curve.gif" />
+    <Content Include="images\logo.gif" />
+    <Content Include="images\logo_med.gif" />
+    <Content Include="images\logo_samveda.gif" />
+    <Content Include="images\lta_but.gif" />
+    <Content Include="images\mail.gif" />
+    <Content Include="images\mail1.gif" />
+    <Content Include="images\mail2.gif" />
+    <Content Include="images\mail3.gif" />
+    <Content Include="images\mail4.gif" />
+    <Content Include="images\mail5.gif" />
+    <Content Include="images\mail6.gif" />
+    <Content Include="images\MClose.gif" />
+    <Content Include="images\MClose_o.gif" />
+    <Content Include="images\medical.gif" />
+    <Content Include="images\medi_but.gif" />
+    <Content Include="images\medi_claim.gif" />
+    <Content Include="images\menu123.css" />
+    <Content Include="images\menu123_new.css" />
+    <Content Include="images\minus.gif" />
+    <Content Include="images\miss_but.gif" />
+    <Content Include="images\mis_but.gif" />
+    <Content Include="images\modify.gif" />
+    <Content Include="images\modify1.gif" />
+    <Content Include="images\modify1_over.gif" />
+    <Content Include="images\money1.gif" />
+    <Content Include="images\monitor.gif" />
+    <Content Include="images\month.bmp" />
+    <Content Include="images\month.jpg" />
+    <Content Include="images\mouse.gif" />
+    <Content Include="images\new.gif" />
+    <Content Include="images\new_add_but.gif" />
+    <Content Include="images\new_add_but1.gif" />
+    <Content Include="images\new_annual_but1.gif" />
+    <Content Include="images\new_annual_but2.gif" />
+    <Content Include="images\new_arro.gif" />
+    <Content Include="images\new_ban.jpg" />
+    <Content Include="images\new_com_but1.gif" />
+    <Content Include="images\new_com_but2.gif" />
+    <Content Include="images\new_cur_but1.gif" />
+    <Content Include="images\new_cur_but2.gif" />
+    <Content Include="images\new_home_butt.gif" />
+    <Content Include="images\new_modify_but.gif" />
+    <Content Include="images\new_preeh_but1.gif" />
+    <Content Include="images\new_preeh_but2.gif" />
+    <Content Include="images\new_pre_but1.gif" />
+    <Content Include="images\new_pre_but2.gif" />
+    <Content Include="images\new_reject.gif" />
+    <Content Include="images\new_reject_over.gif" />
+    <Content Include="images\new_right_image.gif" />
+    <Content Include="images\new_sal_but1.gif" />
+    <Content Include="images\new_sal_but2.gif" />
+    <Content Include="images\new_sec80_but1.gif" />
+    <Content Include="images\new_sec80_but2.gif" />
+    <Content Include="images\new_sec88_but1.gif" />
+    <Content Include="images\new_sec88_but2.gif" />
+    <Content Include="images\next_but1.gif" />
+    <Content Include="images\next_but2.gif" />
+    <Content Include="images\numbers.gif" />
+    <Content Include="images\numbers_new2.gif" />
+    <Content Include="images\number_singlerow.gif" />
+    <Content Include="images\n_delete_but.gif" />
+    <Content Include="images\off_stat.jpg" />
+    <Content Include="images\off_stat_over.jpg" />
+    <Content Include="images\off_stat_r.jpg" />
+    <Content Include="images\off_stat_s.jpg" />
+    <Content Include="images\opinion.gif" />
+    <Content Include="images\opinion_poll1.jpg" />
+    <Content Include="images\opinion_poll2.jpg" />
+    <Content Include="images\organizationhierarchy_small.gif" />
+    <Content Include="images\orgo_line.gif" />
+    <Content Include="images\orgo_line1.gif" />
+    <Content Include="images\orgo_line2.gif" />
+    <Content Include="images\other1.gif" />
+    <Content Include="images\other2.gif" />
+    <Content Include="images\overseas.gif" />
+    <Content Include="images\overseas_travel_but.gif" />
+    <Content Include="images\pdf_icon.gif" />
+    <Content Include="images\perare_but1.gif" />
+    <Content Include="images\perare_but2.gif" />
+    <Content Include="images\performance_appraisal_but.gif" />
+    <Content Include="images\pers_but1.gif" />
+    <Content Include="images\pers_but2.gif" />
+    <Content Include="images\per_butt1.gif" />
+    <Content Include="images\per_butt2.gif" />
+    <Content Include="images\phonehelp.gif" />
+    <Content Include="images\phone_help.gif" />
+    <Content Include="images\pic.gif" />
+    <Content Include="images\planner_butt.gif" />
+    <Content Include="images\plus.gif" />
+    <Content Include="images\pref_but1.gif" />
+    <Content Include="images\pref_but2.gif" />
+    <Content Include="images\print.gif" />
+    <Content Include="images\print_but.gif" />
+    <Content Include="images\print_over.gif" />
+    <Content Include="images\procedures_forms.gif" />
+    <Content Include="images\quality_award.gif" />
+    <Content Include="images\ques.gif" />
+    <Content Include="images\quicklinks.gif" />
+    <Content Include="images\recr_but.gif" />
+    <Content Include="images\reject1.gif" />
+    <Content Include="images\reject1_over.gif" />
+    <Content Include="images\remarks.gif" />
+    <Content Include="images\remarks_but1.gif" />
+    <Content Include="images\remarks_but2.gif" />
+    <Content Include="images\remarks_over.gif" />
+    <Content Include="images\reply_grievance.gif" />
+    <Content Include="images\reply_grievance_over.gif" />
+    <Content Include="images\reports_butt.gif" />
+    <Content Include="images\req1.gif" />
+    <Content Include="images\req2.gif" />
+    <Content Include="images\res_but.gif" />
+    <Content Include="images\right-arr.gif" />
+    <Content Include="images\Right.bmp" />
+    <Content Include="images\right.gif" />
+    <Content Include="images\sci.gif" />
+    <Content Include="images\search1.gif" />
+    <Content Include="images\shadow.gif" />
+    <Content Include="images\signout.gif" />
+    <Content Include="images\signout1.gif" />
+    <Content Include="images\simple.gif" />
+    <Content Include="images\single.gif" />
+    <Content Include="images\single_menu.gif" />
+    <Content Include="images\skill_but1.gif" />
+    <Content Include="images\skill_but2.gif" />
+    <Content Include="images\small_logo.gif" />
+    <Content Include="images\source_details.gif" />
+    <Content Include="images\source_details_over.gif" />
+    <Content Include="images\space.gif" />
+    <Content Include="images\space_polo.gif" />
+    <Content Include="images\speeddecy.gif" />
+    <Content Include="images\speedincy.gif" />
+    <Content Include="images\star1.gif" />
+    <Content Include="images\star_red.gif" />
+    <Content Include="images\stopticker.gif" />
+    <Content Include="images\strength_but1.gif" />
+    <Content Include="images\strength_but2.gif" />
+    <Content Include="images\strip.gif" />
+    <Content Include="images\style.css" />
+    <Content Include="images\style18.css" />
+    <Content Include="images\style_new.css" />
+    <Content Include="images\style_sso.css" />
+    <Content Include="images\support_but.gif" />
+    <Content Include="images\support_but1.gif" />
+    <Content Include="images\support_but2.gif" />
+    <Content Include="images\survey_home.gif" />
+    <Content Include="images\tag.gif" />
+    <Content Include="images\team.gif" />
+    <Content Include="images\thoughtofday.gif" />
+    <Content Include="images\thoughtofday_c.gif" />
+    <Content Include="images\tick.gif" />
+    <Content Include="images\tick1.gif" />
+    <Content Include="images\top-left.gif" />
+    <Content Include="images\top-line.gif" />
+    <Content Include="images\top_ico.gif" />
+    <Content Include="images\train_but.gif" />
+    <Content Include="images\transfers_but.gif" />
+    <Content Include="images\travel.gif" />
+    <Content Include="images\trg_but1.gif" />
+    <Content Include="images\trg_but2.gif" />
+    <Content Include="images\triangle.gif" />
+    <Content Include="images\tt_spinner.gif" />
+    <Content Include="images\unchecked.gif" />
+    <Content Include="images\Validate_js.js" />
+    <Content Include="images\Validate_support.js" />
+    <Content Include="images\view_but.gif" />
+    <Content Include="images\vision1.gif" />
+    <Content Include="images\visiting_card_logo.gif" />
+    <Content Include="images\vol_4.gif" />
+    <Content Include="images\vol_4.jpg" />
+    <Content Include="images\v_sat.gif" />
+    <Content Include="images\warning.gif" />
+    <Content Include="images\without_arrow.gif" />
+    <Content Include="images\with_arrow.gif" />
+    <Content Include="images\worng_password_ani.gif" />
+    <Content Include="images_new\cyient_logo.png" />
+    <Content Include="images_new\favicon.ico" />
+    <Content Include="images_new\help_icon-min.png" />
+    <Content Include="images_new\Home_icon.png" />
+    <Content Include="Images_WebBridge\ar.gif" />
+    <Content Include="Images_WebBridge\ar2.gif" />
+    <Content Include="Images_WebBridge\banner.jpg" />
+    <Content Include="Images_WebBridge\dropdown.css" />
+    <Content Include="Images_WebBridge\fin_icon.gif" />
+    <Content Include="Images_WebBridge\footer.gif" />
+    <Content Include="Images_WebBridge\f_bg.gif" />
+    <Content Include="Images_WebBridge\hea1.gif" />
+    <Content Include="Images_WebBridge\hea2.gif" />
+    <Content Include="Images_WebBridge\help_but.gif" />
+    <Content Include="Images_WebBridge\help_button.gif" />
+    <Content Include="Images_WebBridge\home_but.gif" />
+    <Content Include="Images_WebBridge\hr.gif" />
+    <Content Include="Images_WebBridge\im1.gif" />
+    <Content Include="Images_WebBridge\im2.gif" />
+    <Content Include="Images_WebBridge\im3.gif" />
+    <Content Include="Images_WebBridge\im4.gif" />
+    <Content Include="Images_WebBridge\im5.gif" />
+    <Content Include="Images_WebBridge\im6.gif" />
+    <Content Include="Images_WebBridge\im7.gif" />
+    <Content Include="Images_WebBridge\im8.gif" />
+    <Content Include="Images_WebBridge\im9.gif" />
+    <Content Include="Images_WebBridge\jqueryslidemenu.css" />
+    <Content Include="Images_WebBridge\logo.gif" />
+    <Content Include="Images_WebBridge\signout.gif" />
+    <Content Include="Images_WebBridge\ss.css" />
+    <Content Include="Images_WebBridge\style.css" />
+    <Content Include="Images_WebBridge\top_ban.gif" />
+    <Content Include="Images_WebBridge\top_bg.gif" />
+    <Content Include="Images_WebBridge\user_man.gif" />
+    <Content Include="Images_WebBridge\v.gif" />
+    <Content Include="Includes\Award_TOM_Mail_Format.xsl" />
+    <Content Include="Includes\caldate_new.htm" />
+    <Content Include="Includes\calendar.css" />
+    <Content Include="Includes\calendar.js" />
+    <Content Include="Includes\calendar1.js" />
+    <Content Include="Includes\Check.js" />
+    <Content Include="Includes\CommonGrid.js" />
+    <Content Include="Includes\CommonValidations.js" />
+    <Content Include="Includes\Feedback_Check.js" />
+    <Content Include="Includes\HRstyle.css" />
+    <Content Include="Includes\IndentApprovalMail.xsl" />
+    <Content Include="Includes\IndentPendingApprovalMail.xsl" />
+    <Content Include="Includes\info_logo1.jpg" />
+    <Content Include="Includes\LockScreen.js" />
+    <Content Include="Includes\MENU_HR2.js" />
+    <Content Include="Includes\Page_Lockout.css" />
+    <Content Include="Includes\RequisitionMail.xsl" />
+    <Content Include="Includes\ss.css" />
+    <Content Include="Includes\style.css" />
+    <Content Include="Includes\styler.css" />
+    <Content Include="Includes\style_Menu.css" />
+    <Content Include="Includes\style_new.css" />
+    <Content Include="Includes\style_webbridge.css" />
+    <Content Include="Includes\test5.css" />
+    <Content Include="Includes\Validate_js.js" />
+    <Content Include="Includes\Validate_support.js" />
+    <Content Include="indent_visitingcards_list.aspx" />
+    <Content Include="indent_visitingcards_newindent.aspx" />
+    <Content Include="IndexList.aspx" />
+    <Content Include="js_new\bootstrap.min.js" />
+    <Content Include="js_new\html5.js" />
+    <Content Include="js_new\jquery-1.10.2.min.js" />
+    <Content Include="js_new\jquery-2.1.1.min.js" />
+    <Content Include="js_new\pikaday.js" />
+    <Content Include="Leave_Application_Approval.aspx" />
+    <Content Include="Leave_Application_Approval_Details.aspx" />
+    <Content Include="Leave_Onduty_Dtls.aspx" />
+    <Content Include="Leave_Status.aspx" />
+    <Content Include="Leave_Status_Details.aspx" />
+    <Content Include="Login.aspx" />
+    <Content Include="Login_Bob.aspx" />
+    <Content Include="mBA.aspx" />
+    <Content Include="my_Basket_Of_Allowance.aspx" />
+    <Content Include="my_Basket_Of_Allowances_SMs.aspx" />
+    <Content Include="OTPDetails.aspx" />
+    <Content Include="packages.config" />
+    <Content Include="ApplicationInsights.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="images\hr_big1.JPEG.psd" />
+    <Content Include="images\hr_big1.psd" />
+    <Content Include="images\Hr_butt.zip" />
+    <Content Include="images\images1.zip" />
+    <Content Include="images\images2.zip" />
+    <Content Include="Includes\AwardSupp.rpt" />
+    <Content Include="Includes\Growth.rpt" />
+    <Content Include="Includes\GrowthSupp.rpt" />
+    <Content Include="Includes\HistorySheet.rpt" />
+    <Content Include="Includes\HistorySheet_A.rpt" />
+    <Content Include="Includes\HistorySheet_Asso.rpt" />
+    <Content Include="Includes\HistorySheet_Associate.rpt" />
+    <Content Include="Includes\HistorySupp.rpt" />
+    <Content Include="Includes\ImpactReport.xls" />
+    <Content Include="Includes\PrevEmpHistory.rpt" />
+    <Content Include="Includes\RptGenPwd.rpt" />
+    <Content Include="Includes\SAFManagers.rpt" />
+    <Content Include="Includes\SAFManagersJobPerf.rpt" />
+    <Content Include="Includes\SAFManagersOverAll.rpt" />
+    <Content Include="Includes\SAFSuppCommnets.rpt" />
+    <Content Include="Includes\SafSupportPortintial.rpt" />
+    <Content Include="Includes\SafSupportPortintial_1.rpt" />
+    <Content Include="Includes\SAFSupportTraining.rpt" />
+    <Content Include="Includes\SAF_Print.rpt" />
+    <Content Include="Includes\SupportArea.rpt" />
+    <Content Include="Includes\SupportEval.rpt" />
+    <Content Include="Includes\Supports.rpt" />
+    <Content Include="fonts\fontawesome-webfont.eot" />
+    <Content Include="fonts\fontawesome-webfont.ttf" />
+    <Content Include="fonts\fontawesome-webfont.woff" />
+    <Content Include="fonts\FontAwesome.otf" />
+    <Content Include="Images_WebBridge\vssver.scc" />
+    <None Include="Properties\PublishProfiles\NPS.pubxml" />
+    <None Include="Properties\PublishProfiles\PreCompileWeb.pubxml" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Leave_Application_OnDuty-OnSite.aspx" />
+    <Content Include="scripts\ai.0.22.9-build00167.js" />
+    <Content Include="scripts\ai.0.22.9-build00167.min.js" />
+    <Content Include="SSO_ErrorMessage.aspx" />
+    <Content Include="SSO_WebBridge.aspx" />
+    <Content Include="SSO_WebBridge_LoginPrivilages.aspx" />
+    <Content Include="SSO_WebBridge_Report.aspx" />
+    <Content Include="Super_Annuation.aspx" />
+    <Content Include="Super_Annuation_Gen.aspx" />
+    <Content Include="UserControls\Header.ascx" />
+    <Content Include="vc_preview.aspx" />
+    <Content Include="visitingcards_process.aspx" />
+    <Content Include="visitingcards_process_Excel.aspx" />
+    <Content Include="visitingcard_application.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Associate_Search.aspx.cs">
+      <DependentUpon>Associate_Search.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Associate_Search.aspx.designer.cs">
+      <DependentUpon>Associate_Search.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance_Report.aspx.cs">
+      <DependentUpon>Attendance_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Attendance_Report.aspx.designer.cs">
+      <DependentUpon>Attendance_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Attendance_Report_Master.aspx.cs">
+      <DependentUpon>Attendance_Report_Master.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Attendance_Report_Master.aspx.designer.cs">
+      <DependentUpon>Attendance_Report_Master.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="e-card_2016.aspx.cs">
+      <DependentUpon>e-card_2016.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="e-card_2016.aspx.designer.cs">
+      <DependentUpon>e-card_2016.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ErrMsg.aspx.cs">
+      <DependentUpon>ErrMsg.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ErrMsg.aspx.designer.cs">
+      <DependentUpon>ErrMsg.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="indent_visitingcards_list.aspx.cs">
+      <DependentUpon>indent_visitingcards_list.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="indent_visitingcards_list.aspx.designer.cs">
+      <DependentUpon>indent_visitingcards_list.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="indent_visitingcards_newindent.aspx.cs">
+      <DependentUpon>indent_visitingcards_newindent.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="indent_visitingcards_newindent.aspx.designer.cs">
+      <DependentUpon>indent_visitingcards_newindent.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IndexList.aspx.cs">
+      <DependentUpon>IndexList.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IndexList.aspx.designer.cs">
+      <DependentUpon>IndexList.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Application_Approval.aspx.cs">
+      <DependentUpon>Leave_Application_Approval.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Application_Approval.aspx.designer.cs">
+      <DependentUpon>Leave_Application_Approval.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Application_Approval_Details.aspx.cs">
+      <DependentUpon>Leave_Application_Approval_Details.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Application_Approval_Details.aspx.designer.cs">
+      <DependentUpon>Leave_Application_Approval_Details.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Application_OnDuty-OnSite.aspx.cs">
+      <DependentUpon>Leave_Application_OnDuty-OnSite.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Application_OnDuty-OnSite.aspx.designer.cs">
+      <DependentUpon>Leave_Application_OnDuty-OnSite.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Onduty_Dtls.aspx.cs">
+      <DependentUpon>Leave_Onduty_Dtls.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Onduty_Dtls.aspx.designer.cs">
+      <DependentUpon>Leave_Onduty_Dtls.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Status.aspx.cs">
+      <DependentUpon>Leave_Status.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Status.aspx.designer.cs">
+      <DependentUpon>Leave_Status.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Leave_Status_Details.aspx.cs">
+      <DependentUpon>Leave_Status_Details.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Leave_Status_Details.aspx.designer.cs">
+      <DependentUpon>Leave_Status_Details.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login_Bob.aspx.cs">
+      <DependentUpon>Login_Bob.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login_Bob.aspx.designer.cs">
+      <DependentUpon>Login_Bob.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="mBA.aspx.cs">
+      <DependentUpon>mBA.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="mBA.aspx.designer.cs">
+      <DependentUpon>mBA.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="my_Basket_Of_Allowance.aspx.cs">
+      <DependentUpon>my_Basket_Of_Allowance.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="my_Basket_Of_Allowance.aspx.designer.cs">
+      <DependentUpon>my_Basket_Of_Allowance.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="my_Basket_Of_Allowances_SMs.aspx.cs">
+      <DependentUpon>my_Basket_Of_Allowances_SMs.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="my_Basket_Of_Allowances_SMs.aspx.designer.cs">
+      <DependentUpon>my_Basket_Of_Allowances_SMs.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="OTPDetails.aspx.cs">
+      <DependentUpon>OTPDetails.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="OTPDetails.aspx.designer.cs">
+      <DependentUpon>OTPDetails.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SSO_ErrorMessage.aspx.cs">
+      <DependentUpon>SSO_ErrorMessage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SSO_ErrorMessage.aspx.designer.cs">
+      <DependentUpon>SSO_ErrorMessage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SSO_WebBridge.aspx.cs">
+      <DependentUpon>SSO_WebBridge.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SSO_WebBridge.aspx.designer.cs">
+      <DependentUpon>SSO_WebBridge.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SSO_WebBridge_LoginPrivilages.aspx.cs">
+      <DependentUpon>SSO_WebBridge_LoginPrivilages.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SSO_WebBridge_LoginPrivilages.aspx.designer.cs">
+      <DependentUpon>SSO_WebBridge_LoginPrivilages.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SSO_WebBridge_Report.aspx.cs">
+      <DependentUpon>SSO_WebBridge_Report.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SSO_WebBridge_Report.aspx.designer.cs">
+      <DependentUpon>SSO_WebBridge_Report.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Super_Annuation.aspx.cs">
+      <DependentUpon>Super_Annuation.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Super_Annuation.aspx.designer.cs">
+      <DependentUpon>Super_Annuation.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Super_Annuation_Gen.aspx.cs">
+      <DependentUpon>Super_Annuation_Gen.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Super_Annuation_Gen.aspx.designer.cs">
+      <DependentUpon>Super_Annuation_Gen.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="UserControls\Header.ascx.cs">
+      <DependentUpon>Header.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="vc_preview.aspx.cs">
+      <DependentUpon>vc_preview.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="vc_preview.aspx.designer.cs">
+      <DependentUpon>vc_preview.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="visitingcards_process.aspx.cs">
+      <DependentUpon>visitingcards_process.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="visitingcards_process.aspx.designer.cs">
+      <DependentUpon>visitingcards_process.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="visitingcards_process_Excel.aspx.cs">
+      <DependentUpon>visitingcards_process_Excel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="visitingcards_process_Excel.aspx.designer.cs">
+      <DependentUpon>visitingcards_process_Excel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="visitingcard_application.aspx.cs">
+      <DependentUpon>visitingcard_application.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="visitingcard_application.aspx.designer.cs">
+      <DependentUpon>visitingcard_application.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Business_Layer\Business_Layer.csproj">
+      <Project>{16b8b012-5d51-489f-8aab-04d73bf7d5f0}</Project>
+      <Name>Business_Layer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Common_methods\Common_methods.csproj">
+      <Project>{5a31b1db-2cf0-49a5-8ec1-9b4a5bc9f717}</Project>
+      <Name>Common_methods</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DataAcess_Layer\DataAcess_Layer.csproj">
+      <Project>{977d7120-9dfc-43d0-9b79-f1c491735e07}</Project>
+      <Name>DataAcess_Layer</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup />
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>55519</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:55588/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.9.0\build\Microsoft.ApplicationInsights.DependencyCollector.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.9.0\build\Microsoft.ApplicationInsights.DependencyCollector.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.9.0\build\Microsoft.ApplicationInsights.PerfCounterCollector.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.9.0\build\Microsoft.ApplicationInsights.PerfCounterCollector.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.ApplicationInsights.WindowsServer.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.ApplicationInsights.WindowsServer.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.targets'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.ApplicationInsights.Web.2.9.0\build\Microsoft.ApplicationInsights.Web.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.ApplicationInsights.Web.2.9.0\build\Microsoft.ApplicationInsights.Web.targets'))" />
+  </Target>
+  <Import Project="..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.9.0\build\Microsoft.ApplicationInsights.DependencyCollector.targets" Condition="Exists('..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.9.0\build\Microsoft.ApplicationInsights.DependencyCollector.targets')" />
+  <Import Project="..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.9.0\build\Microsoft.ApplicationInsights.PerfCounterCollector.targets" Condition="Exists('..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.9.0\build\Microsoft.ApplicationInsights.PerfCounterCollector.targets')" />
+  <Import Project="..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.targets" Condition="Exists('..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.targets')" />
+  <Import Project="..\packages\Microsoft.ApplicationInsights.WindowsServer.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.targets" Condition="Exists('..\packages\Microsoft.ApplicationInsights.WindowsServer.2.9.0\build\Microsoft.ApplicationInsights.WindowsServer.targets')" />
+  <Import Project="..\packages\Microsoft.ApplicationInsights.Web.2.9.0\build\Microsoft.ApplicationInsights.Web.targets" Condition="Exists('..\packages\Microsoft.ApplicationInsights.Web.2.9.0\build\Microsoft.ApplicationInsights.Web.targets')" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,428 @@
+<!--
+' ------------------------------------
+'  t_caldate.htm
+'
+'  Purpose: This Page will generate the calender.
+'           
+'  comments
+
+'  Arguments:
+
+'  comments
+'
+'  Author: Charan Kumar Reddy. M
+'  
+'  Date Created: Mar 23rd, 2003
+'
+'  Modification History:
+
+'  When  Who  Why
+'
+' ------------------------------------
+-->
+<html>
+	<head>
+		<script language="javascript">
+
+//Variable decleration
+
+	var strLocation	   // Document Location
+
+	var intM		       // Cur Month
+	var intY		   // Cur Year
+
+	var intFDay		   // First day of the month
+	var intNoDays	   // Number of days in the month
+   
+	var intMPrev	   // Previous Month
+	var intYPrev	   // Previous Year
+
+	var intMNext	   // Next Month
+	var intYNext	   // Next Year
+	var intPos
+	var strDate
+	
+	var frm				// form Name
+	var fld				// Field Name
+	var format			// Format
+	
+	
+	strLocation = document.location
+	strLocation=strLocation.toString()
+	//strLocation="abcdef"
+	intPos = strLocation.indexOf('?');
+
+	if (eval(intPos)==-1)
+	{
+		var dt=new Date()
+		intM = dt.getMonth()
+		intM = intM + 1
+		intY = dt.getFullYear()
+	}
+	else
+	{
+		var strVals = strLocation.substring(intPos+1,strLocation.length)
+		strVals = strVals.toString()
+		//alert(strVals)
+		var arrVals = strVals.split("&")
+		for(j=0;j<=arrVals.length-1;j++)
+		{
+		  var arrTemp = arrVals[j].split("=")
+		  if(arrTemp[0] == 'm')
+				intM = eval(arrTemp[1])
+		  else if(arrTemp[0] == 'y')
+				intY = eval(arrTemp[1])
+		  else if(arrTemp[0] == 'frm')
+		  {
+				frm = arrTemp[1]
+				frm = frm.toString()
+			}
+		  else if(arrTemp[0] == 'fld')
+		  {
+				fld = arrTemp[1]
+				fld = fld.toString()
+			}
+		  else if(arrTemp[0] == 'format')
+		  {
+				format = arrTemp[1]
+				format = format.toString()
+			}
+		  }
+		if(intM==null || intY==null)
+		{
+		  var dt=new Date()
+		  intM = dt.getMonth()
+		  intM = intM + 1
+		  intY = dt.getFullYear()
+		 }
+	}
+
+	//FINDING THE WEEKDAY OF 1ST OF SELECTED MONTH
+	strDate = intM + "/01/" + intY
+	var dtDate=new Date(strDate)
+	intFDay = dtDate.getDay()
+	intFDay = intFDay+1
+	//alert(intFDay)
+
+	//FINDING THE NUMBER OF DAYS IN SELECTED MONTH
+	strDate1 = parseInt(intM+1) + "/01/" + intY
+	var dtDate1=new Date(strDate1)
+	var intOneDay = 1000*60*60*24;
+	intNoDays=Math.ceil((dtDate1.getTime()-dtDate.getTime())/(intOneDay))
+	//alert(intNoDays)
+	
+	//Finding previous month & year
+	strDate = parseInt(intM-1) + "/01/" + intY
+	var dtDate=new Date(strDate)
+	intMPrev = dtDate.getMonth()
+	intMPrev=intMPrev+1
+	intYPrev = dtDate.getFullYear()
+	
+	//Finding next month & year
+	strDate = parseInt(intM+1) + "/01/" + intY
+	var dtDate=new Date(strDate)
+	intMNext = dtDate.getMonth()
+	intMNext=intMNext+1
+	intYNext = dtDate.getFullYear()
+	//alert(dtDate)
+	
+	//alert('<TD WIDTH="12" ALIGN="CENTER" VALIGN="CENTER"><A HREF="caldate.htm?m=' + intMPrev + '&y=' + intYPrev + '&frm=frm1&fld=fld1"><IMG SRC="../images/Left.bmp" WIDTH="8" HEIGHT="8" ALT="Previous Month" BORDER="0"></A></TD>')
+	//var arrMonthNames=new Array('Janyary','February','March')
+	//for(i=0;i<=arrMonthNames.length-1;i++)
+	//	alert(arrMonthNames[i])
+	//intYPrev = dtDate.
+	//document.write(intPos)
+
+  
+  
+	WritePageTop()
+	WriteMonthNameTable()
+	WriteCalTableBegin()
+	WriteWeekLabelRow()
+	GenerateCalendar()
+	WriteCalTableEnd()
+	WritePageBottom()
+	
+function WritePageTop()
+{
+document.write('<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">')
+document.write('<HTML>')
+document.write('<HEAD>')
+document.write('<TITLE>Please Select the Date</TITLE>')
+document.write('<STYLE>')
+document.write('<!-- ')
+document.write('body, td {font-family: Verdana, Tahoma, Arial, Helvetica, Sans Serif; font-size: 8pt;}')
+document.write('select{font-family: Verdana, Tahoma, Arial, Helvetica, Sans Serif; font-size: 8pt; font-weight: bold;background-color: BUTTONFACE; border-color: BUTTONFACE;}')
+document.write(' //-->')
+document.write('</STYLE>')
+document.write('</HEAD>')
+document.write('<BODY BGCOLOR="#FFFFFF">')
+document.write('<FORM id=form1 name=form1>')
+document.write('<DIV ALIGN="CENTER">')
+}
+
+function WriteMonthNameTable()
+{	
+	// -- outputs the table that displays the month name 
+	//' -- and the prev and next buttons
+var i	
+var arrMonthNames=new Array('January','February','March','April','May','June','July','August','September','October','November','December')
+document.write('<TABLE BORDER="0" CELLPADDING="1" CELLSPACING="0" 	WIDTH="200" STYLE="border: 1px solid black;">')
+/*document.write('<TR BGCOLOR="BUTTONFACE" STYLE="border: 1px solid #808080;">')
+document.write('<TD WIDTH="12" ALIGN="CENTER" VALIGN="CENTER"><A HREF="caldate_Format.htm?m=' + intMPrev + '&y=' + intYPrev + '&frm=' + frm + '&fld=' + fld + '&format=' + format + '"><IMG SRC="../images/Left.bmp" WIDTH="8" HEIGHT="8" ALT="Previous Month" BORDER="0"></A></TD>')
+document.write('<TD WIDTH="176" ALIGN="CENTER" VALIGN="TOP"><STRONG>' + arrMonthNames[intM-1] + ', ' + intY + '</STRONG></TD>')
+document.write('<TD WIDTH="12" ALIGN="CENTER" VALIGN="CENTER"><A HREF="caldate_Format.htm?m=' + intMNext + '&y=' + intYNext + '&frm=' + frm + '&fld=' + fld + '&format=' + format + '"><IMG SRC="../images/Right.bmp" WIDTH="8" HEIGHT="8" ALT="Next Month" BORDER="0"></A></TD>')
+document.write('</TR>')*/
+document.write('<TR BGCOLOR="BUTTONFACE" STYLE="border: 1px solid #808080;">')
+document.write('<TD WIDTH="12" ALIGN="CENTER" VALIGN="CENTER"><A HREF="caldate_new.htm?m=' + intMPrev + '&y=' + intYPrev + '&frm=' + frm + '&fld=' + fld + '&format=' + format + '"><IMG SRC="../images/Left.bmp" WIDTH="8" HEIGHT="8" ALT="Previous Month" BORDER="0"></A></TD>')
+document.write('<TD WIDTH="176" ALIGN="CENTER" VALIGN="TOP"><STRONG>')
+document.write('<select name="cmbMonth" onchange="fnLoadDt()">')
+for(i=1;i<=12;i++)
+{
+	if(i==intM)
+		document.write('<option value="' + i + '" selected>' + arrMonthNames[i-1] + '</option>')
+	else
+		document.write('<option value="' + i + '">' + arrMonthNames[i-1] + '</option>')	
+	}
+document.write('</select>')
+document.write('<select name="cmbYear" onchange="fnLoadDt()">')
+for(i=intY-100;i<=intY+100;i++)
+{
+	if(i==intY)
+		document.write('<option value="' + i + '" selected>' + i + '</option>')
+	else
+		document.write('<option value="' + i + '">' + i + '</option>')	
+	}
+document.write('</select>')
+document.write('</STRONG></TD>')
+document.write('<TD WIDTH="12" ALIGN="CENTER" VALIGN="CENTER"><A HREF="caldate_new.htm?m=' + intMNext + '&y=' + intYNext + '&frm=' + frm + '&fld=' + fld + '&format=' + format + '"><IMG SRC="../images/Right.bmp" WIDTH="8" HEIGHT="8" ALT="Next Month" BORDER="0"></A></TD>')
+document.write('</TR>')
+document.write('</TABLE>')
+}
+
+function WriteCalTableBegin()
+{
+document.write('<TABLE BORDER="0" CELLPADDING="1" CELLSPACING="0" WIDTH="200" STYLE="border: 1px solid black;">')
+}
+
+function WriteWeekLabelRow()
+{
+document.write('<TR><TD colspan="9">&nbsp;</TD></TR>')
+//#a0c0c0
+document.write('<TR bgcolor="white">')
+document.write('<TD> </TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="red"><B>S</B></font></TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="blue"><B>M</B></font></TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="blue"><B>T</B></font></TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="blue"><B>W</B></font></TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="blue"><B>T</B></font></TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="blue"><B>F</B></font></TD>')
+document.write('<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"><font color="blue"><B>S</B></font></TD>')
+document.write('<TD> </TD>')
+document.write('</TR>')
+document.write('<TR>')
+document.write('<TD> </TD>')
+document.write('<TD COLSPAN="7"><HR SIZE="1" COLOR="#808080" NOSHADE></TD>')
+document.write('<TD> </TD>')
+document.write('</TR>')
+}
+
+function WriteCalTableEnd()
+{
+document.write('<TR>')
+document.write('<TD> </TD>')
+document.write('<TD COLSPAN="7"><HR SIZE="1" COLOR="#808080" NOSHADE></A></TD>')
+document.write('<TD> </A></TD>')
+document.write('</TR>')
+document.write('<TR>')
+document.write('<TD> </A></TD>')
+document.write('<TD COLSPAN="7" ALIGN="CENTER" VALIGN="TOP">')
+//document.write('<FORM id=form1 name=form1>')
+document.write('<INPUT TYPE="BUTTON" NAME="B" VALUE="Today" STYLE="font-family: Tahoma; font-size: 8pt; width: 48px; height: 20px;" onclick=javascript:today("' + frm + '","' + fld + '","' + format + '")>&nbsp;')
+document.write('<INPUT TYPE="BUTTON" NAME="B" VALUE="Close" STYLE="font-family: Tahoma; font-size: 8pt; width: 48px; height: 20px;" onclick="javascript:window.close()">&nbsp;')
+document.write('<INPUT TYPE="BUTTON" NAME="B" VALUE="Clear" STYLE="font-family: Tahoma; font-size: 8pt; width: 48px; height: 20px;" onclick=javascript:fnClear("' + frm + '","' + fld + '")>&nbsp;')
+//document.write('</FORM>')
+document.write('</TD>')
+document.write('<TD> </A></TD>')
+document.write('</TR>')
+document.write('</TABLE>')
+}
+
+function WritePageBottom()
+{
+document.write('</DIV>')
+document.write('</FORM>')
+document.write('</BODY>')
+document.write('</HTML>')
+}
+
+function fnLoadDt()
+{
+	var lclM = document.form1.cmbMonth.value
+	var lclY = document.form1.cmbYear.value
+
+	document.location.href='caldate_new.htm?m=' + lclM + '&y=' + lclY + '&frm=' + frm + '&fld=' + fld + '&format=' + format
+	//alert("dfd")
+	//document.form1.submit()
+	}
+
+
+
+
+function GenerateCalendar()
+{
+var i
+document.write('<TR>')			// -- Row begin
+document.write('<TD> </TD>')	// -- Left blank column
+for(i=1;i<=42;i++)				//	-- Dump all the days
+{
+
+	if(i < intFDay)								// -- is it before the beginning of the month
+		WriteInActiveCalDay(' ')					// -- write a blank
+	else if(i > intNoDays + intFDay - 1)			//		 -- Is it after the end of the month
+		WriteInActiveCalDay(' ')					// -- Write a blank
+	else
+		WriteActiveCalDay(i- intFDay +1 , i)	// -- Write the day
+
+
+		if(i % 7 == 0)		// -- Do we need to go to the next row?
+		{
+			// -- we are at the end of the week
+			document.write('<TD> </TD>')		// -- Right blank column
+			document.write('</TR>')				// -- End of the Row
+			if(i <= intNoDays + intFDay - 1)	// -- Do we need another row? 
+			{
+				document.write('<TR>')			// -- Row begin
+				document.write('<TD> </TD>')		// -- Left blank column
+			}
+			else
+				break							// -- we have exceeded the number of days, get out
+		}
+
+}
+
+	if(i % 7 != 0)					// -- End the row
+	{
+		while(i % 7 > 0)
+		{
+			WriteInActiveCalDay(' ')
+			i = i+1
+		}
+
+		document.Write('<TD> </TD>')	// -- Right blank column
+		document.Write('</TR>')			// -- End of the Row
+	}
+
+}
+
+
+
+
+
+function WriteInActiveCalDay(sLabel)
+{
+	document.write("<TD WIDTH='20' ALIGN='CENTER' VALIGN='TOP' BGCOLOR='#abcdef'>" + sLabel + "</TD>")
+}
+//------------------------------------------------------
+function WriteActiveCalDay(sLabel, su)
+{
+	var bcolor
+	var mont
+	var dt=new Date()
+	mont=eval(dt.getMonth())
+	mont=mont+1
+	//alert(dt.getDate() + "==" + sLabel + " && " + mont + "==" + intM + " && " + dt.getFullYear() + "==" + intY)
+	if((dt.getDate()==sLabel) && (mont==intM) && (dt.getFullYear()==intY))
+		bcolor="pink"
+	else
+		bcolor="#abcdef"
+	//alert(bcolor)
+	//intM = dt.getMonth()
+	//intM = intM + 1
+	//intY = dt.getFullYear()
+		
+	if(su % 7 == 1)
+		document.write("<TD WIDTH='20' ALIGN='CENTER' VALIGN='TOP' bgcolor='" + bcolor + "'><A HREF='#' style='text-decoration:none' onclick=assign('" + sLabel + "/" + intM + "/" + intY + "','" + frm + "','" + fld + "','" + format + "')><font color='Red'><B>" + sLabel + "</B></font></A></TD>")
+	else
+		document.write("<TD WIDTH='20' ALIGN='CENTER' VALIGN='TOP' bgcolor='" + bcolor + "'><A HREF='#' style='text-decoration:none' onclick=assign('" + sLabel + "/" + intM + "/" + intY + "','" + frm + "','" + fld + "','" + format + "')><font color='black'><B>" + sLabel + "</B></font></A></TD>")
+	//<TD WIDTH="20" ALIGN="CENTER" VALIGN="TOP"<%if int(month(date))=int(intM) and int(day(date))=int(sLabel) and int(year(date))=int(intY) then%>bgcolor="silver" <%else%> bgcolor="white" <%end if%>>	<A HREF="#" onclick="assign('<%=sLabel%>/<%=intM%>/<%=intY%>','<%=request("frm")%>','<%=request("fld")%>')" style="text-decoration:none"><font color="<%if su mod 7 = 1 then%>red<%else%>black<%end if%>"><B><%=sLabel%></B></font></A></TD><%=vbCrLf%>
+}
+
+
+
+function assign(SelDate, frmName, fldName, fldFormat)
+{//alert(SelDate +","+ frmName +","+ fldName +","+ fldFormat)
+	var arrDts = SelDate.split("/")
+	var dd,mm,yy
+	dd=arrDts[0]
+	mm=arrDts[1]
+	yy=arrDts[2]
+	while(dd.toString().length<2)
+	{
+		dd = "0" + dd.toString()
+		}
+	while(mm.toString().length<2)
+	{
+		mm = "0" + mm.toString()
+		}
+	if(fldFormat=="DD/MM/YYYY")
+		SelDate = dd + "/" + mm + "/" + yy
+	else
+		SelDate = mm + "/" + dd + "/" + yy
+		
+	val= "opener.document." + frmName + "." + fldName
+	val = eval(val)
+	val.value = SelDate 
+	val.focus()
+	window.close()
+}
+
+function fnClear(frmName, fldName)
+{
+	var strCntrl	
+	
+	strCntrl= "opener.document." + frmName + "." + fldName
+	strCntrl = eval(strCntrl)
+	strCntrl.value = ""
+	//strCntrl.focus()
+	window.close()
+}
+
+function today(frmName, fldName, fldFormat)
+{//alert(frmName +","+ fldName +","+ fldFormat)
+	var dt = new Date()
+	da = dt.getDate()
+	while(da.toString().length<2)
+	{
+		da = "0" + da.toString()
+		}
+	mo = dt.getMonth()+1
+	while(mo.toString().length<2)
+	{
+		mo = "0" + mo.toString()
+		}
+		
+	if(fldFormat=="DD/MM/YYYY")
+		today = da + "/" + mo + "/" + dt.getYear()
+	else
+		today = mo + "/" + da + "/" + dt.getYear()
+		
+	//opener.document.frm1.dt.value = dt.getDate() + "/" + mo + "/" + dt.getYear()
+	todayval= "opener.document." + frmName + "." + fldName
+	todayval = eval(todayval)
+	todayval.value = today
+	//alert(today)
+	todayval.focus()
+	window.close()
+}
+
+
+
+
+
+
+		</script>
+	</head>
+	<body>
+	</body>
+</html>
